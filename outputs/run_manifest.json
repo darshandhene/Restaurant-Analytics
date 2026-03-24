@@ -1,0 +1,21 @@
+{
+  "total_interactions": 25847,
+  "unique_locations": 312,
+  "date_range": {
+    "start": "2023-01-01",
+    "end": "2023-12-30"
+  },
+  "key_finding": {
+    "evening_uplift_pct": 23.39,
+    "evening_mean_engagement": 0.2979,
+    "non_evening_mean_engagement": 0.2414,
+    "p_value": 0.0,
+    "statistically_significant": true
+  },
+  "top_location": {
+    "location_id": "LOC_0166",
+    "avg_engagement": 0.4808
+  },
+  "avg_stars": 2.514,
+  "avg_engagement": 0.2711
+}

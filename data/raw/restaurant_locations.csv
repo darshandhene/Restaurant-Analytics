@@ -1,0 +1,313 @@
+location_id,name,neighborhood,cuisine,base_popularity,latitude,longitude,seating_capacity,price_range
+LOC_0001,Chinese Kitchen 1,Hyde Park,Chinese,1.11,42.003162,-87.619665,40,1
+LOC_0002,Mediterranean Kitchen 2,Wicker Park,Mediterranean,1.45,41.806485,-87.642573,50,1
+LOC_0003,French Kitchen 3,Bucktown,French,2.8,41.863367,-87.542018,150,1
+LOC_0004,Italian Kitchen 4,Hyde Park,Italian,1.19,41.854053,-87.763389,75,3
+LOC_0005,Middle Eastern Kitchen 5,Lincoln Park,Middle Eastern,1.41,41.77278,-87.62969,75,4
+LOC_0006,Italian Kitchen 6,South Loop,Italian,2.71,41.899655,-87.64375,100,2
+LOC_0007,Ethiopian Kitchen 7,Chinatown,Ethiopian,3.01,41.889944,-87.757723,150,1
+LOC_0008,Korean Kitchen 8,Hyde Park,Korean,1.28,41.9474,-87.581298,20,3
+LOC_0009,Indian Kitchen 9,Bucktown,Indian,2.42,41.733394,-87.688755,100,2
+LOC_0010,French Kitchen 10,Lincoln Park,French,2.5,41.949636,-87.571764,30,2
+LOC_0011,Indian Kitchen 11,Old Town,Indian,2.67,41.86638,-87.631017,50,4
+LOC_0012,Ethiopian Kitchen 12,Hyde Park,Ethiopian,0.96,41.943175,-87.53586,30,3
+LOC_0013,French Kitchen 13,Pilsen,French,1.43,41.982604,-87.531173,150,4
+LOC_0014,Korean Kitchen 14,River North,Korean,1.66,41.86969,-87.592269,30,2
+LOC_0015,Greek Kitchen 15,Bridgeport,Greek,3.76,42.040124,-87.511266,100,3
+LOC_0016,American Kitchen 16,Lincoln Park,American,1.82,41.938247,-87.64072,30,4
+LOC_0017,Indian Kitchen 17,Logan Square,Indian,1.14,41.921307,-87.609941,40,3
+LOC_0018,American Kitchen 18,Chinatown,American,2.99,41.814086,-87.733928,30,2
+LOC_0019,Chinese Kitchen 19,Humboldt Park,Chinese,1.08,42.027855,-87.758744,50,3
+LOC_0020,Indian Kitchen 20,Bronzeville,Indian,3.06,42.043759,-87.645009,20,2
+LOC_0021,Middle Eastern Kitchen 21,Chinatown,Middle Eastern,0.63,42.013989,-87.533874,20,3
+LOC_0022,American Kitchen 22,Ukrainian Village,American,2.82,41.892057,-87.592431,75,2
+LOC_0023,Chinese Kitchen 23,River North,Chinese,2.3,41.997228,-87.602716,20,2
+LOC_0024,Thai Kitchen 24,Humboldt Park,Thai,1.93,42.012216,-87.610658,30,2
+LOC_0025,French Kitchen 25,River North,French,2.45,41.900201,-87.569434,20,4
+LOC_0026,Japanese Kitchen 26,Old Town,Japanese,2.03,41.893468,-87.628312,50,3
+LOC_0027,Mexican Kitchen 27,River North,Mexican,3.16,41.899521,-87.770847,150,4
+LOC_0028,Peruvian Kitchen 28,Wicker Park,Peruvian,2.8,41.945869,-87.692153,75,2
+LOC_0029,Italian Kitchen 29,Lincoln Park,Italian,0.87,41.945688,-87.561262,50,3
+LOC_0030,French Kitchen 30,Bridgeport,French,0.43,41.754265,-87.505448,100,2
+LOC_0031,Chinese Kitchen 31,Little Italy,Chinese,0.55,42.037838,-87.66282,100,1
+LOC_0032,Middle Eastern Kitchen 32,Rogers Park,Middle Eastern,3.06,41.880705,-87.703113,20,2
+LOC_0033,French Kitchen 33,Humboldt Park,French,1.07,41.84991,-87.59345,20,1
+LOC_0034,Peruvian Kitchen 34,River North,Peruvian,3.51,41.797977,-87.51354,150,3
+LOC_0035,Thai Kitchen 35,West Loop,Thai,1.1,41.73213,-87.771753,100,3
+LOC_0036,Japanese Kitchen 36,Rogers Park,Japanese,1.43,41.760621,-87.669845,150,1
+LOC_0037,Chinese Kitchen 37,West Loop,Chinese,2.32,41.999771,-87.602392,50,3
+LOC_0038,Indian Kitchen 38,Chinatown,Indian,2.57,41.744975,-87.556639,40,4
+LOC_0039,American Kitchen 39,Lincoln Park,American,2.74,41.995706,-87.793018,30,2
+LOC_0040,Chinese Kitchen 40,Hyde Park,Chinese,0.8,41.846281,-87.509726,50,1
+LOC_0041,Mediterranean Kitchen 41,Lakeview,Mediterranean,1.38,42.025765,-87.542476,20,3
+LOC_0042,Korean Kitchen 42,Lincoln Park,Korean,4.12,41.804172,-87.770005,50,1
+LOC_0043,Mexican Kitchen 43,Lakeview,Mexican,2.31,41.900703,-87.610449,75,1
+LOC_0044,Korean Kitchen 44,South Loop,Korean,0.91,41.739713,-87.520721,30,1
+LOC_0045,Mexican Kitchen 45,West Loop,Mexican,1.44,41.966529,-87.614535,75,3
+LOC_0046,Ethiopian Kitchen 46,Old Town,Ethiopian,2.7,41.879664,-87.730032,75,2
+LOC_0047,American Kitchen 47,Rogers Park,American,0.99,41.895441,-87.672733,30,2
+LOC_0048,Ethiopian Kitchen 48,Lincoln Park,Ethiopian,2.28,41.741134,-87.605237,20,3
+LOC_0049,Korean Kitchen 49,Little Italy,Korean,1.59,42.039458,-87.787052,75,1
+LOC_0050,French Kitchen 50,Ukrainian Village,French,2.72,41.92029,-87.591275,150,4
+LOC_0051,Indian Kitchen 51,Lincoln Park,Indian,3.88,41.862294,-87.693994,30,2
+LOC_0052,Korean Kitchen 52,West Loop,Korean,3.11,41.843922,-87.619165,75,1
+LOC_0053,Ethiopian Kitchen 53,Lincoln Park,Ethiopian,1.64,41.728962,-87.537002,40,1
+LOC_0054,Thai Kitchen 54,River North,Thai,3.1,41.994742,-87.548501,30,1
+LOC_0055,Japanese Kitchen 55,River North,Japanese,2.08,41.997377,-87.725796,100,2
+LOC_0056,Mexican Kitchen 56,River North,Mexican,1.85,41.716414,-87.719398,150,3
+LOC_0057,Thai Kitchen 57,Wicker Park,Thai,1.38,41.896328,-87.537004,20,2
+LOC_0058,Indian Kitchen 58,Bridgeport,Indian,1.79,41.74773,-87.795637,100,3
+LOC_0059,Middle Eastern Kitchen 59,Bronzeville,Middle Eastern,1.38,41.857819,-87.526859,100,3
+LOC_0060,American Kitchen 60,Humboldt Park,American,1.64,42.043011,-87.652215,75,2
+LOC_0061,Greek Kitchen 61,Ukrainian Village,Greek,3.03,42.013876,-87.657812,75,4
+LOC_0062,Mexican Kitchen 62,Humboldt Park,Mexican,1.21,41.89205,-87.639673,50,2
+LOC_0063,American Kitchen 63,Wicker Park,American,3.31,41.919765,-87.775472,100,1
+LOC_0064,Ethiopian Kitchen 64,Chinatown,Ethiopian,2.78,42.023415,-87.729165,50,2
+LOC_0065,Ethiopian Kitchen 65,Wicker Park,Ethiopian,2.94,41.710665,-87.539836,100,2
+LOC_0066,Korean Kitchen 66,Bridgeport,Korean,1.23,41.731222,-87.639399,20,3
+LOC_0067,Korean Kitchen 67,Rogers Park,Korean,2.43,41.887987,-87.623948,20,2
+LOC_0068,Korean Kitchen 68,Bucktown,Korean,2.8,41.874387,-87.700895,20,2
+LOC_0069,Thai Kitchen 69,Pilsen,Thai,1.91,41.760681,-87.53097,150,1
+LOC_0070,Japanese Kitchen 70,Andersonville,Japanese,2.45,41.790266,-87.748734,40,3
+LOC_0071,Peruvian Kitchen 71,Wicker Park,Peruvian,0.3,42.038798,-87.586714,50,2
+LOC_0072,French Kitchen 72,Little Italy,French,2.93,41.754027,-87.655658,40,2
+LOC_0073,Italian Kitchen 73,Pilsen,Italian,4.39,41.9396,-87.77364,150,3
+LOC_0074,Korean Kitchen 74,Little Italy,Korean,0.67,42.025335,-87.550814,50,2
+LOC_0075,Korean Kitchen 75,Ukrainian Village,Korean,2.6,41.716833,-87.565546,40,3
+LOC_0076,French Kitchen 76,Old Town,French,2.07,41.883073,-87.692351,75,2
+LOC_0077,Mediterranean Kitchen 77,Bronzeville,Mediterranean,3.47,41.888923,-87.668377,20,2
+LOC_0078,Peruvian Kitchen 78,River North,Peruvian,4.17,41.740914,-87.51805,150,3
+LOC_0079,Chinese Kitchen 79,Bucktown,Chinese,1.76,41.976009,-87.754498,20,3
+LOC_0080,Middle Eastern Kitchen 80,River North,Middle Eastern,3.2,41.736021,-87.639056,150,3
+LOC_0081,Mediterranean Kitchen 81,Rogers Park,Mediterranean,3.74,41.970159,-87.796339,40,3
+LOC_0082,Vietnamese Kitchen 82,Logan Square,Vietnamese,2.37,41.904187,-87.679745,150,2
+LOC_0083,French Kitchen 83,Ukrainian Village,French,2.19,41.735774,-87.524375,75,4
+LOC_0084,Peruvian Kitchen 84,Andersonville,Peruvian,3.11,41.957755,-87.51969,100,4
+LOC_0085,Middle Eastern Kitchen 85,River North,Middle Eastern,1.94,41.816251,-87.706567,40,2
+LOC_0086,Korean Kitchen 86,Bridgeport,Korean,1.18,41.739994,-87.675649,30,4
+LOC_0087,Indian Kitchen 87,Wicker Park,Indian,3.49,41.858354,-87.757743,20,2
+LOC_0088,Japanese Kitchen 88,Pilsen,Japanese,1.54,41.704583,-87.600939,150,4
+LOC_0089,American Kitchen 89,Lakeview,American,2.75,41.804859,-87.707019,100,3
+LOC_0090,Middle Eastern Kitchen 90,Humboldt Park,Middle Eastern,2.02,41.897694,-87.780287,100,3
+LOC_0091,Italian Kitchen 91,Bronzeville,Italian,0.33,41.736044,-87.699691,150,4
+LOC_0092,Vietnamese Kitchen 92,Bucktown,Vietnamese,1.62,41.993926,-87.539902,20,2
+LOC_0093,Mediterranean Kitchen 93,Lincoln Park,Mediterranean,3.16,41.899305,-87.533762,50,2
+LOC_0094,Mexican Kitchen 94,Wicker Park,Mexican,3.32,41.839014,-87.599574,75,2
+LOC_0095,Italian Kitchen 95,Chinatown,Italian,3.24,41.986105,-87.697455,30,3
+LOC_0096,Indian Kitchen 96,Lincoln Park,Indian,3.34,41.776829,-87.507636,50,1
+LOC_0097,Middle Eastern Kitchen 97,Bucktown,Middle Eastern,2.8,41.707864,-87.719397,30,3
+LOC_0098,Korean Kitchen 98,Hyde Park,Korean,2.35,41.760088,-87.718308,40,3
+LOC_0099,Chinese Kitchen 99,Bucktown,Chinese,1.53,41.952071,-87.768026,100,1
+LOC_0100,Greek Kitchen 100,Pilsen,Greek,2.27,42.020044,-87.674369,50,3
+LOC_0101,Italian Kitchen 101,Old Town,Italian,2.98,41.785872,-87.683211,40,2
+LOC_0102,Greek Kitchen 102,Little Italy,Greek,3.76,42.02789,-87.580228,20,2
+LOC_0103,Chinese Kitchen 103,Bridgeport,Chinese,2.5,41.754135,-87.613,30,1
+LOC_0104,Mediterranean Kitchen 104,Lakeview,Mediterranean,1.21,41.786241,-87.554269,75,1
+LOC_0105,Middle Eastern Kitchen 105,Humboldt Park,Middle Eastern,3.18,41.941696,-87.64361,50,2
+LOC_0106,Mediterranean Kitchen 106,Humboldt Park,Mediterranean,2.55,42.043202,-87.528991,50,2
+LOC_0107,Ethiopian Kitchen 107,Lakeview,Ethiopian,1.8,41.894532,-87.658037,150,1
+LOC_0108,Korean Kitchen 108,Hyde Park,Korean,2.06,41.960773,-87.783535,40,2
+LOC_0109,Indian Kitchen 109,Bucktown,Indian,2.49,41.726934,-87.591113,30,3
+LOC_0110,Indian Kitchen 110,South Loop,Indian,3.8,41.919062,-87.534207,30,3
+LOC_0111,Indian Kitchen 111,Wicker Park,Indian,2.31,41.834387,-87.520223,40,4
+LOC_0112,Ethiopian Kitchen 112,Rogers Park,Ethiopian,1.06,42.005787,-87.504775,30,1
+LOC_0113,Chinese Kitchen 113,Hyde Park,Chinese,1.07,41.800534,-87.711108,100,2
+LOC_0114,American Kitchen 114,Chinatown,American,2.54,41.979296,-87.722305,50,2
+LOC_0115,Mediterranean Kitchen 115,Old Town,Mediterranean,3.85,41.781085,-87.51718,150,2
+LOC_0116,Ethiopian Kitchen 116,Humboldt Park,Ethiopian,1.85,41.980269,-87.611067,150,3
+LOC_0117,Chinese Kitchen 117,Lincoln Park,Chinese,3.41,41.985542,-87.732668,75,2
+LOC_0118,Chinese Kitchen 118,Lakeview,Chinese,1.38,41.74533,-87.533376,20,3
+LOC_0119,Korean Kitchen 119,Bucktown,Korean,2.6,41.788427,-87.798475,40,3
+LOC_0120,Thai Kitchen 120,Bronzeville,Thai,2.72,41.890323,-87.540652,20,3
+LOC_0121,Mediterranean Kitchen 121,Humboldt Park,Mediterranean,1.91,41.783542,-87.520973,50,3
+LOC_0122,French Kitchen 122,Pilsen,French,1.89,41.756266,-87.55461,100,3
+LOC_0123,Indian Kitchen 123,South Loop,Indian,3.89,41.703175,-87.554396,100,2
+LOC_0124,Vietnamese Kitchen 124,Hyde Park,Vietnamese,3.06,41.963795,-87.563358,50,3
+LOC_0125,Chinese Kitchen 125,Bronzeville,Chinese,3.52,41.821059,-87.613725,40,3
+LOC_0126,Peruvian Kitchen 126,Old Town,Peruvian,2.73,41.813264,-87.653407,40,2
+LOC_0127,Middle Eastern Kitchen 127,Wicker Park,Middle Eastern,2.62,41.884458,-87.552224,40,2
+LOC_0128,Peruvian Kitchen 128,Wicker Park,Peruvian,2.11,41.75287,-87.6703,75,4
+LOC_0129,Greek Kitchen 129,West Loop,Greek,0.97,41.961043,-87.739892,20,3
+LOC_0130,Italian Kitchen 130,South Loop,Italian,1.44,42.004018,-87.567021,150,2
+LOC_0131,Chinese Kitchen 131,Bronzeville,Chinese,2.65,41.861734,-87.79963,150,1
+LOC_0132,Chinese Kitchen 132,South Loop,Chinese,1.23,41.90369,-87.719302,40,4
+LOC_0133,Mediterranean Kitchen 133,Little Italy,Mediterranean,3.56,41.952661,-87.602905,20,3
+LOC_0134,Korean Kitchen 134,Pilsen,Korean,2.48,42.045332,-87.757251,100,3
+LOC_0135,American Kitchen 135,Rogers Park,American,1.92,41.730753,-87.694812,20,3
+LOC_0136,Italian Kitchen 136,Hyde Park,Italian,2.4,42.033042,-87.762734,40,1
+LOC_0137,Korean Kitchen 137,Pilsen,Korean,2.6,41.94993,-87.559482,100,3
+LOC_0138,Greek Kitchen 138,Hyde Park,Greek,1.65,41.925252,-87.642079,30,2
+LOC_0139,Thai Kitchen 139,Bronzeville,Thai,2.59,41.815156,-87.658945,75,1
+LOC_0140,French Kitchen 140,Humboldt Park,French,2.95,42.041178,-87.604902,30,2
+LOC_0141,American Kitchen 141,Bridgeport,American,1.65,41.996186,-87.611371,50,2
+LOC_0142,French Kitchen 142,Rogers Park,French,0.43,42.005698,-87.529789,100,3
+LOC_0143,Mexican Kitchen 143,Humboldt Park,Mexican,2.37,41.992599,-87.729262,30,3
+LOC_0144,Middle Eastern Kitchen 144,Chinatown,Middle Eastern,2.12,41.999035,-87.652317,100,1
+LOC_0145,Middle Eastern Kitchen 145,Bridgeport,Middle Eastern,0.47,41.836879,-87.509176,30,3
+LOC_0146,Peruvian Kitchen 146,West Loop,Peruvian,2.34,41.782136,-87.534887,100,1
+LOC_0147,Ethiopian Kitchen 147,Bucktown,Ethiopian,3.12,41.916001,-87.587967,100,1
+LOC_0148,Japanese Kitchen 148,Ukrainian Village,Japanese,4.0,41.856229,-87.540735,100,2
+LOC_0149,Italian Kitchen 149,Rogers Park,Italian,0.91,41.736158,-87.624599,50,1
+LOC_0150,Mediterranean Kitchen 150,Bronzeville,Mediterranean,0.77,41.886286,-87.762278,100,2
+LOC_0151,Italian Kitchen 151,Chinatown,Italian,3.28,41.935411,-87.666875,75,4
+LOC_0152,Italian Kitchen 152,Bridgeport,Italian,2.05,42.002613,-87.569444,40,4
+LOC_0153,Chinese Kitchen 153,Old Town,Chinese,0.99,41.927932,-87.768022,50,1
+LOC_0154,Peruvian Kitchen 154,Pilsen,Peruvian,1.86,41.898456,-87.578465,50,3
+LOC_0155,Middle Eastern Kitchen 155,Pilsen,Middle Eastern,1.59,41.811019,-87.53933,20,1
+LOC_0156,Korean Kitchen 156,Hyde Park,Korean,3.82,41.833147,-87.63545,20,2
+LOC_0157,Mexican Kitchen 157,Little Italy,Mexican,2.58,41.832925,-87.541,30,2
+LOC_0158,Japanese Kitchen 158,South Loop,Japanese,4.16,41.967709,-87.556104,30,3
+LOC_0159,Ethiopian Kitchen 159,Ukrainian Village,Ethiopian,1.26,42.034131,-87.603592,40,1
+LOC_0160,Thai Kitchen 160,Streeterville,Thai,2.02,41.934534,-87.521118,50,2
+LOC_0161,Vietnamese Kitchen 161,Chinatown,Vietnamese,2.64,41.74266,-87.745655,150,3
+LOC_0162,Ethiopian Kitchen 162,Hyde Park,Ethiopian,2.26,42.021213,-87.672642,100,3
+LOC_0163,French Kitchen 163,River North,French,2.49,41.986716,-87.534738,20,3
+LOC_0164,Vietnamese Kitchen 164,Bridgeport,Vietnamese,2.51,41.894823,-87.723307,50,2
+LOC_0165,Chinese Kitchen 165,Humboldt Park,Chinese,3.75,41.858119,-87.624017,150,2
+LOC_0166,Italian Kitchen 166,South Loop,Italian,4.46,41.780586,-87.738144,40,2
+LOC_0167,Ethiopian Kitchen 167,Old Town,Ethiopian,0.92,41.943301,-87.678704,100,2
+LOC_0168,American Kitchen 168,Lakeview,American,1.7,41.970418,-87.720531,75,3
+LOC_0169,Korean Kitchen 169,Lincoln Park,Korean,1.68,41.881671,-87.779716,75,1
+LOC_0170,Thai Kitchen 170,Andersonville,Thai,2.68,41.766614,-87.784298,50,3
+LOC_0171,Mexican Kitchen 171,Little Italy,Mexican,1.1,42.035169,-87.747409,150,3
+LOC_0172,Vietnamese Kitchen 172,Chinatown,Vietnamese,2.66,41.932719,-87.561365,100,2
+LOC_0173,Mediterranean Kitchen 173,Humboldt Park,Mediterranean,1.15,41.789967,-87.563629,20,3
+LOC_0174,Thai Kitchen 174,South Loop,Thai,2.15,41.821213,-87.728283,20,2
+LOC_0175,Middle Eastern Kitchen 175,Rogers Park,Middle Eastern,4.04,41.873937,-87.502353,75,2
+LOC_0176,Peruvian Kitchen 176,South Loop,Peruvian,4.23,41.886368,-87.583573,40,3
+LOC_0177,Middle Eastern Kitchen 177,Rogers Park,Middle Eastern,2.49,41.821135,-87.507317,30,3
+LOC_0178,Chinese Kitchen 178,River North,Chinese,1.18,41.811136,-87.514161,100,1
+LOC_0179,Mediterranean Kitchen 179,Wicker Park,Mediterranean,4.74,41.971853,-87.763389,50,2
+LOC_0180,Chinese Kitchen 180,Old Town,Chinese,1.46,41.916856,-87.60494,40,2
+LOC_0181,Mexican Kitchen 181,West Loop,Mexican,2.06,41.916824,-87.710793,150,2
+LOC_0182,Japanese Kitchen 182,Lincoln Park,Japanese,2.3,41.721802,-87.647173,150,2
+LOC_0183,Indian Kitchen 183,West Loop,Indian,1.97,41.953511,-87.562372,150,2
+LOC_0184,Indian Kitchen 184,Lincoln Park,Indian,0.24,42.037338,-87.725426,100,2
+LOC_0185,Peruvian Kitchen 185,Pilsen,Peruvian,2.76,41.813225,-87.549709,75,4
+LOC_0186,Japanese Kitchen 186,Bronzeville,Japanese,1.75,41.859032,-87.546693,150,1
+LOC_0187,Italian Kitchen 187,Logan Square,Italian,3.46,41.838067,-87.662166,75,4
+LOC_0188,Korean Kitchen 188,Little Italy,Korean,2.83,41.726746,-87.71619,30,1
+LOC_0189,Japanese Kitchen 189,Andersonville,Japanese,1.4,41.779438,-87.533183,150,2
+LOC_0190,Japanese Kitchen 190,Humboldt Park,Japanese,1.29,41.729677,-87.585103,75,3
+LOC_0191,Mediterranean Kitchen 191,Lincoln Park,Mediterranean,2.48,42.047056,-87.508775,40,3
+LOC_0192,Greek Kitchen 192,Humboldt Park,Greek,4.3,41.848504,-87.775215,50,3
+LOC_0193,Mediterranean Kitchen 193,Andersonville,Mediterranean,0.57,41.915255,-87.56761,20,4
+LOC_0194,Vietnamese Kitchen 194,Bronzeville,Vietnamese,1.17,41.903848,-87.575578,50,1
+LOC_0195,Peruvian Kitchen 195,Bucktown,Peruvian,2.92,41.892532,-87.683404,30,4
+LOC_0196,Japanese Kitchen 196,Rogers Park,Japanese,2.95,41.790451,-87.636795,75,3
+LOC_0197,Middle Eastern Kitchen 197,Andersonville,Middle Eastern,2.47,41.890759,-87.504599,100,2
+LOC_0198,Italian Kitchen 198,Streeterville,Italian,3.29,41.870938,-87.754797,50,3
+LOC_0199,Japanese Kitchen 199,Ukrainian Village,Japanese,3.7,41.94111,-87.538003,150,3
+LOC_0200,Peruvian Kitchen 200,West Loop,Peruvian,1.45,42.008508,-87.716629,40,2
+LOC_0201,Italian Kitchen 201,Bucktown,Italian,1.41,41.765809,-87.693385,75,2
+LOC_0202,Thai Kitchen 202,Logan Square,Thai,2.2,41.962341,-87.572397,50,2
+LOC_0203,Peruvian Kitchen 203,Humboldt Park,Peruvian,2.91,42.010169,-87.622087,75,3
+LOC_0204,Indian Kitchen 204,Andersonville,Indian,1.28,41.732547,-87.623539,50,2
+LOC_0205,Mediterranean Kitchen 205,Lincoln Park,Mediterranean,2.51,41.870309,-87.620189,40,2
+LOC_0206,American Kitchen 206,Humboldt Park,American,1.13,42.043689,-87.737047,50,2
+LOC_0207,Ethiopian Kitchen 207,Chinatown,Ethiopian,1.93,41.777214,-87.620532,40,3
+LOC_0208,American Kitchen 208,Streeterville,American,0.44,41.843467,-87.548059,40,3
+LOC_0209,Japanese Kitchen 209,Chinatown,Japanese,3.52,41.708467,-87.550491,75,3
+LOC_0210,Mexican Kitchen 210,Streeterville,Mexican,1.46,41.994677,-87.74417,20,2
+LOC_0211,Chinese Kitchen 211,West Loop,Chinese,0.84,41.852898,-87.581148,100,1
+LOC_0212,French Kitchen 212,Old Town,French,1.43,41.704691,-87.715176,30,2
+LOC_0213,Mexican Kitchen 213,Hyde Park,Mexican,2.74,41.793849,-87.753085,50,1
+LOC_0214,Italian Kitchen 214,Rogers Park,Italian,0.66,41.82157,-87.53005,30,3
+LOC_0215,Chinese Kitchen 215,Ukrainian Village,Chinese,1.38,41.9757,-87.612672,75,4
+LOC_0216,Japanese Kitchen 216,Bronzeville,Japanese,2.56,42.040202,-87.617442,20,1
+LOC_0217,Italian Kitchen 217,River North,Italian,1.52,41.890787,-87.505845,75,3
+LOC_0218,Korean Kitchen 218,Ukrainian Village,Korean,1.0,41.996422,-87.671411,75,4
+LOC_0219,Korean Kitchen 219,Chinatown,Korean,4.29,41.890901,-87.781318,100,3
+LOC_0220,Mexican Kitchen 220,Bucktown,Mexican,1.7,41.757647,-87.700935,100,3
+LOC_0221,Mediterranean Kitchen 221,Bridgeport,Mediterranean,3.21,42.031323,-87.631945,50,3
+LOC_0222,Korean Kitchen 222,Wicker Park,Korean,3.35,41.97942,-87.68842,150,3
+LOC_0223,Greek Kitchen 223,Bronzeville,Greek,2.76,41.902158,-87.609625,150,3
+LOC_0224,Middle Eastern Kitchen 224,Bridgeport,Middle Eastern,1.96,41.810867,-87.542846,40,3
+LOC_0225,Mediterranean Kitchen 225,Ukrainian Village,Mediterranean,1.71,41.956422,-87.553887,75,2
+LOC_0226,Middle Eastern Kitchen 226,Pilsen,Middle Eastern,2.05,42.038494,-87.674672,150,1
+LOC_0227,Italian Kitchen 227,Streeterville,Italian,2.41,41.704413,-87.632073,20,1
+LOC_0228,Italian Kitchen 228,Rogers Park,Italian,2.6,41.803771,-87.524538,100,3
+LOC_0229,Korean Kitchen 229,South Loop,Korean,2.16,41.872974,-87.551525,50,2
+LOC_0230,Japanese Kitchen 230,Chinatown,Japanese,2.83,42.016876,-87.578099,30,3
+LOC_0231,Thai Kitchen 231,Chinatown,Thai,1.52,41.71089,-87.578212,30,2
+LOC_0232,Mediterranean Kitchen 232,Andersonville,Mediterranean,2.2,41.992964,-87.716217,150,2
+LOC_0233,Thai Kitchen 233,Bridgeport,Thai,1.19,41.781467,-87.557781,50,3
+LOC_0234,Mexican Kitchen 234,Bronzeville,Mexican,1.36,41.856469,-87.661893,50,2
+LOC_0235,Mexican Kitchen 235,Lincoln Park,Mexican,2.63,42.021327,-87.715989,20,2
+LOC_0236,Mexican Kitchen 236,Humboldt Park,Mexican,2.25,41.954335,-87.708575,150,2
+LOC_0237,Peruvian Kitchen 237,Humboldt Park,Peruvian,1.11,41.792161,-87.786163,20,2
+LOC_0238,Greek Kitchen 238,Old Town,Greek,1.72,42.007042,-87.700878,100,3
+LOC_0239,Ethiopian Kitchen 239,Chinatown,Ethiopian,1.31,41.976206,-87.627995,75,1
+LOC_0240,Japanese Kitchen 240,Rogers Park,Japanese,1.28,41.93422,-87.551214,20,1
+LOC_0241,Mediterranean Kitchen 241,Bridgeport,Mediterranean,3.0,42.012383,-87.666986,75,3
+LOC_0242,Korean Kitchen 242,Rogers Park,Korean,0.99,41.834579,-87.6537,100,2
+LOC_0243,Greek Kitchen 243,Wicker Park,Greek,1.28,41.789037,-87.691444,50,3
+LOC_0244,Mexican Kitchen 244,Andersonville,Mexican,3.54,41.798239,-87.737902,75,2
+LOC_0245,Middle Eastern Kitchen 245,Little Italy,Middle Eastern,1.33,41.776478,-87.680961,100,4
+LOC_0246,Mediterranean Kitchen 246,Lakeview,Mediterranean,2.79,41.877594,-87.537733,75,3
+LOC_0247,Mexican Kitchen 247,Old Town,Mexican,2.7,41.955451,-87.535322,75,3
+LOC_0248,Ethiopian Kitchen 248,South Loop,Ethiopian,3.11,41.700548,-87.60908,150,3
+LOC_0249,Indian Kitchen 249,Bridgeport,Indian,3.5,41.7323,-87.621104,50,4
+LOC_0250,Vietnamese Kitchen 250,South Loop,Vietnamese,3.41,41.926258,-87.533588,75,1
+LOC_0251,Mexican Kitchen 251,Bronzeville,Mexican,1.81,41.742195,-87.529264,100,3
+LOC_0252,Italian Kitchen 252,Andersonville,Italian,2.22,41.90202,-87.786878,75,3
+LOC_0253,French Kitchen 253,Pilsen,French,3.05,41.889887,-87.541477,100,2
+LOC_0254,Mexican Kitchen 254,Wicker Park,Mexican,4.17,42.011378,-87.796307,40,3
+LOC_0255,French Kitchen 255,Logan Square,French,0.78,41.749908,-87.532971,20,4
+LOC_0256,Ethiopian Kitchen 256,Humboldt Park,Ethiopian,0.4,41.977102,-87.621203,20,3
+LOC_0257,Mediterranean Kitchen 257,West Loop,Mediterranean,1.48,41.940896,-87.757834,75,2
+LOC_0258,Greek Kitchen 258,Lincoln Park,Greek,1.56,41.870748,-87.760986,30,1
+LOC_0259,French Kitchen 259,Bucktown,French,2.82,42.044405,-87.713478,150,1
+LOC_0260,Ethiopian Kitchen 260,Little Italy,Ethiopian,1.85,41.786418,-87.548435,40,2
+LOC_0261,Mexican Kitchen 261,Streeterville,Mexican,3.09,41.990741,-87.636552,20,2
+LOC_0262,Ethiopian Kitchen 262,Lincoln Park,Ethiopian,1.78,41.917231,-87.739606,75,1
+LOC_0263,American Kitchen 263,West Loop,American,1.8,41.860463,-87.788606,100,3
+LOC_0264,American Kitchen 264,West Loop,American,3.45,42.032189,-87.646129,50,2
+LOC_0265,Peruvian Kitchen 265,Pilsen,Peruvian,0.78,41.854428,-87.618273,20,2
+LOC_0266,Mexican Kitchen 266,Little Italy,Mexican,2.81,41.906992,-87.558023,40,2
+LOC_0267,Mediterranean Kitchen 267,Lakeview,Mediterranean,0.52,41.72186,-87.534961,40,1
+LOC_0268,Middle Eastern Kitchen 268,Bridgeport,Middle Eastern,1.47,41.710692,-87.538385,30,1
+LOC_0269,French Kitchen 269,Chinatown,French,3.27,41.703102,-87.500654,30,3
+LOC_0270,Middle Eastern Kitchen 270,Hyde Park,Middle Eastern,1.22,41.749998,-87.573972,75,3
+LOC_0271,Peruvian Kitchen 271,Lakeview,Peruvian,2.9,41.953102,-87.7159,50,2
+LOC_0272,Greek Kitchen 272,Pilsen,Greek,2.27,41.725311,-87.513465,40,3
+LOC_0273,Mediterranean Kitchen 273,Wicker Park,Mediterranean,2.32,41.750819,-87.586967,150,2
+LOC_0274,Indian Kitchen 274,Wicker Park,Indian,3.1,41.707709,-87.625023,150,2
+LOC_0275,Middle Eastern Kitchen 275,Lakeview,Middle Eastern,2.99,41.743022,-87.533402,150,3
+LOC_0276,Vietnamese Kitchen 276,Bucktown,Vietnamese,1.8,41.86211,-87.729604,75,3
+LOC_0277,Ethiopian Kitchen 277,Logan Square,Ethiopian,3.15,42.008697,-87.552867,150,1
+LOC_0278,American Kitchen 278,South Loop,American,3.12,41.796659,-87.587907,150,2
+LOC_0279,Korean Kitchen 279,Andersonville,Korean,1.98,41.900133,-87.52784,40,2
+LOC_0280,Thai Kitchen 280,Little Italy,Thai,1.33,41.921449,-87.588843,30,1
+LOC_0281,Ethiopian Kitchen 281,Ukrainian Village,Ethiopian,3.72,42.030394,-87.71931,50,3
+LOC_0282,Japanese Kitchen 282,South Loop,Japanese,1.58,41.851455,-87.66269,30,3
+LOC_0283,French Kitchen 283,Lincoln Park,French,2.2,41.845529,-87.584104,20,3
+LOC_0284,Thai Kitchen 284,Ukrainian Village,Thai,1.94,41.803356,-87.75902,150,1
+LOC_0285,French Kitchen 285,Lincoln Park,French,1.22,41.902711,-87.774398,40,2
+LOC_0286,Thai Kitchen 286,Little Italy,Thai,2.49,41.784661,-87.526679,30,1
+LOC_0287,Middle Eastern Kitchen 287,Logan Square,Middle Eastern,4.1,41.908296,-87.797023,40,3
+LOC_0288,American Kitchen 288,Pilsen,American,1.56,42.041605,-87.762335,75,1
+LOC_0289,Middle Eastern Kitchen 289,Bridgeport,Middle Eastern,2.79,41.819631,-87.578292,150,2
+LOC_0290,Greek Kitchen 290,South Loop,Greek,0.75,41.891437,-87.551071,150,3
+LOC_0291,Ethiopian Kitchen 291,Andersonville,Ethiopian,2.47,41.786311,-87.654777,150,1
+LOC_0292,Vietnamese Kitchen 292,South Loop,Vietnamese,1.01,41.896453,-87.566922,20,2
+LOC_0293,Indian Kitchen 293,South Loop,Indian,1.69,41.751437,-87.556663,50,2
+LOC_0294,Greek Kitchen 294,Ukrainian Village,Greek,2.61,41.888585,-87.781811,100,1
+LOC_0295,Italian Kitchen 295,Little Italy,Italian,2.99,42.035277,-87.641102,150,2
+LOC_0296,Japanese Kitchen 296,Old Town,Japanese,4.1,41.896306,-87.540812,50,3
+LOC_0297,American Kitchen 297,South Loop,American,2.24,41.93069,-87.767332,50,4
+LOC_0298,Mediterranean Kitchen 298,Chinatown,Mediterranean,2.21,41.852949,-87.621932,150,2
+LOC_0299,Vietnamese Kitchen 299,Bronzeville,Vietnamese,2.02,41.944409,-87.681438,30,4
+LOC_0300,Ethiopian Kitchen 300,Andersonville,Ethiopian,3.14,41.860382,-87.565595,50,2
+LOC_0301,Korean Kitchen 301,South Loop,Korean,3.19,41.981664,-87.786183,30,2
+LOC_0302,Indian Kitchen 302,Wicker Park,Indian,3.06,41.868312,-87.60127,30,4
+LOC_0303,Mexican Kitchen 303,Wicker Park,Mexican,3.85,41.731753,-87.790215,40,4
+LOC_0304,American Kitchen 304,Old Town,American,3.12,41.929821,-87.72788,30,3
+LOC_0305,Chinese Kitchen 305,Rogers Park,Chinese,0.75,42.034712,-87.755547,75,2
+LOC_0306,Japanese Kitchen 306,Logan Square,Japanese,3.92,41.993881,-87.756856,150,3
+LOC_0307,Vietnamese Kitchen 307,Hyde Park,Vietnamese,2.39,41.874139,-87.738596,75,2
+LOC_0308,Mexican Kitchen 308,Chinatown,Mexican,1.74,41.803335,-87.536151,20,2
+LOC_0309,Peruvian Kitchen 309,Andersonville,Peruvian,1.33,41.753058,-87.537235,150,1
+LOC_0310,Indian Kitchen 310,Rogers Park,Indian,2.06,41.906651,-87.781601,100,1
+LOC_0311,Mediterranean Kitchen 311,Bucktown,Mediterranean,0.92,41.700516,-87.581197,50,2
+LOC_0312,Peruvian Kitchen 312,Humboldt Park,Peruvian,0.73,42.013614,-87.554592,40,2
